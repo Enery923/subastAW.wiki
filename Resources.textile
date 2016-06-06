@@ -1,2 +1,2 @@
-Base de datos gratuita: [Mariadb](https://mariadb.com/kb/es/a-mariadb-primer-01-intro/)
-"Instalación y configuración de Git en Debian":https://www.digitalocean.com/community/tutorials/how-to-install-git-on-debian-8)
+Base de datos gratuita: "Mariadb":https://mariadb.com/kb/es/a-mariadb-primer-01-intro/
+"Instalación y configuración de Git en Debian":https://www.digitalocean.com/community/tutorials/how-to-install-git-on-debian-8
